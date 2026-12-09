@@ -23,12 +23,13 @@ ResultsList buscaba cada cotización de nuevo por identificador al renderizarla.
 
 Importar la raíz del repositorio en Vercel con el perfil Vite. vercel.json define el comando npm run build, la salida dist y la reescritura de /criptomonedas/:id para admitir recargas directas. No se requieren variables de entorno.
 
-URL pública pendiente de asignación por Vercel.
+[Abrir Pulso Abierto en Vercel](https://pulso-teclab.vercel.app/)
 
 ## Verificación final
 
 - Fecha local de verificación: 8 de diciembre de 2026.
 - npm run test: 12 pruebas de Node y 5 de Vitest aprobadas. ESLint sin errores.
 - npm run build: compilación correcta. npm run preview: comprobado en Chromium a 390 y 1440 px.
-- Se verificaron validación, consulta, detalle, regreso y persistencia tras recargar. Se usaron datos simulados y una respuesta real obtenida por HTTP y reproducida en el navegador. La solicitud directa desde Chromium devolvió ERR_EMPTY_RESPONSE.
-- Código alojado en [GitHub](https://github.com/josecanaya/pulso-teclab). Pendientes: despliegue en Vercel y comprobación pública con conexión directa.
+- En desarrollo y preview se comprobó la interfaz móvil y de escritorio con respuestas controladas.
+- Despliegue realizado en [Vercel](https://pulso-teclab.vercel.app/) desde [GitHub](https://github.com/josecanaya/pulso-teclab).
+- Verificación pública del 8 de diciembre de 2026. El formulario rechazó una búsqueda de un carácter y la consulta general devolvió tres precios reales en USD. Bitcoin conservó la marca al abrir y recargar [su detalle](https://pulso-teclab.vercel.app/criptomonedas/bitcoin). Al quitarla y volver al listado, el contador indicó cero favoritas. No se observaron errores bloqueantes de la aplicación.
